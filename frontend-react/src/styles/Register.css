@@ -1,0 +1,113 @@
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('/images/register.jpg') no-repeat;
+    background-size: 100% 100%;
+}
+
+.register-box {
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.register-box h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.register-box input {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #000;
+    background-color: white;
+    display: block;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 5px;
+    min-height: 20px;
+}
+
+.register-box button {
+    width: 100%;
+    padding: 12px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    margin-top: 30px;
+}
+
+.register-box button:hover {
+    background: #218838;
+}
+
+.register-box label {
+    font-weight: bold;
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    color: rgb(14, 11, 10);
+}
+
+.login-link {
+    display: block;
+    margin-top: 15px;
+    color: #9205de;
+    text-decoration: none;
+}
+
+.role-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0 20px 0;
+    text-align: left;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.radio-label:hover {
+    border-color: #28a745;
+    background-color: #f0f9ff;
+}
+
+.radio-label input[type="radio"] {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+}
+
+.radio-label input[type="radio"]:checked+span {
+    font-weight: bold;
+    color: #28a745;
+}
+
+.radio-label span {
+    flex: 1;
+    font-size: 15px;
+}

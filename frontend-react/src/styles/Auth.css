@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url('/images/car.png') no-repeat center center/cover;
+}
+
+.auth-box {
+  padding: 40px;
+  text-align: center;
+  width: 350px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+}
+
+.auth-box h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  color: white;
+  background-color: #23c3f0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  background-color: #28a745;
+}
+
+.toggle-link {
+  display: block;
+  margin-top: 15px;
+  color: #9205de;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.admin-link {
+  display: block;
+  margin-top: 10px;
+  color: #666;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.error-message {
+  color: red;
+  margin-top: 5px;
+  font-size: 14px;
+}
